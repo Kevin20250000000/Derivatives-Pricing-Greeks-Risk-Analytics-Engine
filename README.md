@@ -1,0 +1,334 @@
+# Option Greeks Risk Engine
+### Production-Style Derivatives Risk Analytics Platform
+
+A production-style derivatives risk engine built in Python for pricing, risk analytics, model validation, and market risk management.
+
+The project integrates **Black-Scholes**, **Heston**, **Monte Carlo Simulation**, **Greeks Analytics**, **Delta Hedging**, **VaR Backtesting**, **Stress Testing**, **Market Validation**, and **SR 11-7 style model governance** into a single quantitative risk platform.
+
+---
+
+## Project Highlights
+
+✔ Black-Scholes Pricing Engine
+
+✔ Heston Stochastic Volatility Model
+
+✔ Monte Carlo Pricing Engine
+
+✔ Full Greeks Analytics
+- Delta
+- Gamma
+- Vega
+- Theta
+- Rho
+
+✔ Dynamic Delta Hedging Simulation
+
+✔ Portfolio Stress Testing
+
+✔ Historical VaR Backtesting
+
+✔ Market Price Validation
+
+✔ Heston Model Calibration
+
+✔ SQL Risk Data Pipeline
+
+✔ Streamlit Dashboard
+
+✔ FastAPI Risk Service
+
+✔ SR 11-7 Style Model Documentation
+
+---
+
+# System Architecture
+
+```
+Market Data
+      │
+      ▼
+SQL / CSV Pipeline
+      │
+      ▼
+Pricing Models
+──────────────────────────
+Black-Scholes
+Heston
+Monte Carlo
+──────────────────────────
+      │
+      ▼
+Greeks Analytics
+      │
+      ▼
+Portfolio Risk Engine
+      │
+      ├───────────────┐
+      ▼               ▼
+Stress Testing     Delta Hedging
+      │               │
+      └───────────────┘
+              │
+              ▼
+Model Validation
+(Kupiec / Christoffersen /
+Traffic Light)
+
+              │
+              ▼
+Reports / Dashboard / API
+```
+
+---
+
+# Quantitative Models
+
+## Pricing Models
+
+- Black-Scholes
+- Heston COS Method
+- Monte Carlo Simulation
+
+---
+
+## Greeks
+
+The engine calculates:
+
+- Delta
+- Gamma
+- Vega
+- Theta
+- Rho
+
+using
+
+- Closed-form solutions
+- Pathwise Monte Carlo estimators
+- Finite Difference methods
+
+---
+
+## Risk Analytics
+
+The platform includes
+
+- Portfolio Greeks Aggregation
+- Delta Hedging Simulation
+- Scenario Analysis
+- Interest Rate Shock
+- Volatility Shock
+- Stress Testing
+
+---
+
+## Market Validation
+
+Model outputs are benchmarked against market prices using
+
+- RMSE
+- MAE
+- Pricing Bias
+- Bid-Ask Pass Rate
+
+The Heston model can be calibrated to synthetic market option chains.
+
+---
+
+## VaR Backtesting
+
+Historical VaR validation includes
+
+- Kupiec Proportion of Failures Test
+- Christoffersen Conditional Coverage Test
+- Basel Traffic Light Test
+
+---
+
+## Data Engineering
+
+Integrated SQL/Python ETL pipeline
+
+- SQLAlchemy
+- Pandas
+- CSV Export
+- Automated Reporting
+
+---
+
+## Dashboard
+
+Interactive dashboard built with
+
+- Streamlit
+
+Features
+
+- Greeks Report
+- Portfolio Risk
+- Stress Testing
+- Pricing Comparison
+
+---
+
+## API
+
+REST API implemented using
+
+- FastAPI
+
+Supports
+
+- Pricing
+- Greeks
+- Risk Reports
+
+---
+
+# Technologies
+
+Python
+
+NumPy
+
+Pandas
+
+SciPy
+
+SQLAlchemy
+
+Matplotlib
+
+FastAPI
+
+Streamlit
+
+Concurrent Futures
+
+---
+
+# Repository Structure
+
+```
+Option-Greeks-Risk-Engine/
+
+│
+
+├── option_greeks_engine.py
+
+├── README.md
+
+├── requirements.txt
+
+├── screenshots/
+
+│      dashboard.png
+
+│      stress_test.png
+
+│      validation.png
+
+│
+
+└── docs/
+
+       SR11-7_Model_Documentation.pdf
+```
+
+---
+
+# Sample Output
+
+## Greeks Report
+
+| Trade | Delta | Gamma | Vega | Theta | Rho |
+|-------|-------|--------|-------|--------|------|
+| CALL100 | ... | ... | ... | ... | ... |
+
+---
+
+## Stress Testing
+
+| Scenario | Portfolio PnL |
+|----------|---------------|
+| Rate +200bp | ... |
+| Vol Spike | ... |
+| Parallel Shift | ... |
+
+---
+
+## Validation
+
+- Kupiec Test
+
+- Christoffersen Test
+
+- Basel Traffic Light
+
+---
+
+# Screenshots
+
+*(Add screenshots here)*
+
+Dashboard
+
+Greeks Report
+
+Stress Test
+
+Validation Results
+
+Market Calibration
+
+---
+
+# Applications
+
+This project demonstrates practical experience in
+
+- Quantitative Risk Management
+- Market Risk
+- Model Validation
+- Derivatives Pricing
+- Greeks Analytics
+- Model Governance
+- Risk Reporting
+
+---
+
+# Future Enhancements
+
+- SABR Model
+
+- Local Volatility
+
+- American Option Pricing
+
+- CVA / DVA
+
+- XVA Analytics
+
+- GPU Monte Carlo
+
+- Multi-Asset Portfolio Support
+
+---
+
+# Author
+
+**Kevin Kuang**
+
+MBA (STEM)
+
+Quantitative Risk Management
+
+Python | Quantitative Finance | Derivatives | Model Validation 
+
+
+## Professional Summary
+
+Designed and implemented a production-style derivatives risk platform covering option pricing, Greeks analytics, Monte Carlo simulation, stochastic volatility modeling, portfolio stress testing, market validation, VaR backtesting, and SR 11-7 style model governance.
+
+The project demonstrates practical quantitative risk engineering skills commonly required in Market Risk, Quantitative Risk, Model Validation, and Front Office Quant roles.
