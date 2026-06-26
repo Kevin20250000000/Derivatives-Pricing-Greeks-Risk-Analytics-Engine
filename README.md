@@ -238,24 +238,34 @@ Option-Greeks-Risk-Engine/
 
 ## Screenshots
 
-* VOLATILITY SURFACE 
+## （1）VOLATILITY SURFACE 
+
 <img width="1988" height="1483" alt="fig1_vol_surface" src="https://github.com/user-attachments/assets/c684659d-6239-4870-b032-a05309c6d6dc" />
 
-* OPTION GREEKS vs STRIKE
+## （2）OPTION GREEKS vs STRIKE
+
 <img width="2501" height="1615" alt="fig2_greeks_term_structure" src="https://github.com/user-attachments/assets/93060b82-99cf-4aba-b4f0-f4b09ef3ec7c" />
 
 
-* DELTA HEDGE P&L ANALYSIS
+## （3） DELTA HEDGE P&L ANALYSIS
+
+
 <img width="2501" height="1089" alt="fig3_delta_hedge_pnl" src="https://github.com/user-attachments/assets/3cbb8693-021f-4029-96c1-a71fdf43c3b5" />
 
-* VaR BACKTESTING REPORT
+## （4）VaR BACKTESTING REPORT 
+
+
 <img width="2501" height="1966" alt="fig4_var_backtest" src="https://github.com/user-attachments/assets/6dddfa91-bf60-4fbc-b3e0-065377af8c1f" />
 
 
-* ENHANCED STRESS TESTING
+## （5）ENHANCED STRESS TESTING 
+
+
 <img width="2501" height="1644" alt="fig5_stress_test" src="https://github.com/user-attachments/assets/76f30389-8b87-47cb-927d-f45cadc6bebb" />
 
-* MODEL VALIDATION REPORT BS vs Heston vs Calibrated Heston | SR
+## （6） MODEL VALIDATION REPORT BS vs Heston vs Calibrated Heston | SR 
+
+
 <img width="2501" height="1615" alt="fig6_model_benchmark" src="https://github.com/user-attachments/assets/3d7eac00-f9a2-469d-bcba-676799930093" />
 
 
