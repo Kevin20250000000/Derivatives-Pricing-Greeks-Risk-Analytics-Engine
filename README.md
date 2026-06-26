@@ -245,8 +245,6 @@ Option-Greeks-Risk-Engine/
 <img width="2501" height="1615" alt="fig2_greeks_term_structure" src="https://github.com/user-attachments/assets/93060b82-99cf-4aba-b4f0-f4b09ef3ec7c" />
 
 
-* Dashboard 
-
 * DELTA HEDGE P&L ANALYSIS
 <img width="2501" height="1089" alt="fig3_delta_hedge_pnl" src="https://github.com/user-attachments/assets/3cbb8693-021f-4029-96c1-a71fdf43c3b5" />
 
