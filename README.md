@@ -236,38 +236,6 @@ Option-Greeks-Risk-Engine/
        SR11-7_Model_Documentation.pdf
 ```
 
----
-
-## Sample Output
-
-## Greeks Report
-
-| Trade | Delta | Gamma | Vega | Theta | Rho |
-|-------|-------|--------|-------|--------|------|
-| CALL100 | ... | ... | ... | ... | ... |
-
----
-
-## Stress Testing
-
-| Scenario | Portfolio PnL |
-|----------|---------------|
-| Rate +200bp | ... |
-| Vol Spike | ... |
-| Parallel Shift | ... |
-
----
-
-## Validation
-
-- Kupiec Test
-
-- Christoffersen Test
-
-- Basel Traffic Light
-
----
-
 ## Screenshots
 
 * VOLATILITY SURFACE 
