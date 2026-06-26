@@ -1,4 +1,4 @@
-# Option Greeks Risk Engine
+# Derivatives Risk Analytics Engine 
 ### Production-Style Derivatives Risk Analytics Platform
 
 A production-style derivatives risk engine built in Python for pricing, risk analytics, model validation, and market risk management.
