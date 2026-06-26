@@ -1,12 +1,12 @@
 """
-Option Greeks Risk Engine  
+Derivatives Risk Analytics Engine 
 ============================================
 Single-file implementation combining Black-Scholes, Heston, Monte Carlo pricing,
 full Greeks, delta hedging simulations, SQL/Python pipelines, validation tests,
 SR 11-7 documentation, and optional Streamlit/FastAPI interfaces.
 
 Run:
-  python3 option_greeks_engine_v.py
+  python Derivatives Risk Analytics Engine_v.py
 
 Sections:
   1. Configuration
@@ -16,7 +16,8 @@ Sections:
   5. Documentation
   6. Dashboard / API
 
-CHANGELOG v1 → v3
+
+
 ==================
 [Accuracy / Formula Fixes]
   BS-1  : Removed duplicate delta block in BlackScholesModel.greeks() (2 wasted norm.cdf calls).
