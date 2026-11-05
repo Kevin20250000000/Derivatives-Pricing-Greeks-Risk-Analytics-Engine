@@ -1,5 +1,5 @@
 """
-Derivatives Risk Analytics Engine 
+Greeks Anomaly Detection & Machine Learning Risk Proxy 
 ============================================
 Single-file implementation combining Black-Scholes, Heston, Monte Carlo pricing,
 full Greeks, delta hedging simulations, SQL/Python pipelines, validation tests,
