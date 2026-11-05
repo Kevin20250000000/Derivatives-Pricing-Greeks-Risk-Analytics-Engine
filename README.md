@@ -1,4 +1,5 @@
-# Derivatives Risk Analytics Engine 
+# Greeks Anomaly Detection & Machine Learning Risk Proxy 
+ 
 ### Production-Style Derivatives Risk Analytics Platform
 
 A production-style derivatives risk engine built in Python for pricing, risk analytics, model validation, and market risk management.
