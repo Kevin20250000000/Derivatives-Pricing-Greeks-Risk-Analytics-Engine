@@ -1,4 +1,4 @@
-# Advanced Derivatives Valuation & Quantitative Model Risk Framework  
+# Advanced Derivatives Valuation & Quantitative Model Risk Framework 
  
 ### Production-Style Derivatives Risk Analytics Platform
 
