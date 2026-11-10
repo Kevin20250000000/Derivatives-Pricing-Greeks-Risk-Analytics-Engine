@@ -1,4 +1,4 @@
-# Greeks Anomaly Detection & Machine Learning Risk Proxy 
+# Advanced Derivatives Valuation & Quantitative Model Risk Framework  
  
 ### Production-Style Derivatives Risk Analytics Platform
 
