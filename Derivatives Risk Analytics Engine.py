@@ -1,5 +1,5 @@
 """
-Greeks Anomaly Detection & Machine Learning Risk Proxy 
+Advanced Derivatives Valuation & Quantitative Model Risk Framework  
 ============================================
 Single-file implementation combining Black-Scholes, Heston, Monte Carlo pricing,
 full Greeks, delta hedging simulations, SQL/Python pipelines, validation tests,
