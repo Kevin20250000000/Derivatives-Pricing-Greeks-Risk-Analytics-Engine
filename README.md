@@ -1,4 +1,7 @@
-# Advanced Derivatives Valuation & Quantitative Model Risk Framework 
+# Derivatives Pricing & Greeks Risk Analytics Engine
+
+<img width="432" height="11" alt="image" src="https://github.com/user-attachments/assets/6a0bbb41-22b2-40e0-a5a3-3222416acc9c" />
+ 
  
 ### Production-Style Derivatives Risk Analytics Platform
 
